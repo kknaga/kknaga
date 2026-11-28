@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "kknaga",
+  "compatibility_date": "2024-09-23",
+  "assets": {
+    "directory": "./out"
+  },
+  "routes": [
+    {
+      "pattern": "kknaga.com",
+      "custom_domain": true
+    },
+    {
+      "pattern": "www.kknaga.com",
+      "custom_domain": true
+    }
+  ]
+}
