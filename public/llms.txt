@@ -1,0 +1,17 @@
+# Kareem Aboualnaga
+
+> kknaga.com is the personal portfolio and CV page of Kareem Aboualnaga, a technical lead based in London, UK. He leads the global search frontend at HubSpot. Before that he worked at AWS in Amsterdam and London, eBay, ABN AMRO Bank, SendCloud and Qurba, and started out as a freelancer on Upwork in 2017.
+
+The site is a single page covering his career history from 2017 to the present, plus personal projects. Since 2017 he has built and run personal websites that serve hundreds of thousands of users, self-hosted on a server at home. He speaks Arabic and English, and a little Dutch.
+
+## Main pages
+
+- [Homepage](https://kknaga.com/): Career history, background and personal projects.
+- [LinkedIn](https://www.linkedin.com/in/kkmet/): LinkedIn profile.
+
+## Personal projects
+
+- [lolskin.info](https://lolskin.info): League of Legends skins database.
+- [hexfuser.com](https://hexfuser.com): League of Legends build randomizer.
+- [kkmet.com](https://kkmet.com): Personal project site.
+- [thecarpicker.com](https://thecarpicker.com): Random car picker.
