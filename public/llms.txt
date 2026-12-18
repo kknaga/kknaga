@@ -1,17 +1,22 @@
-# Kareem Aboualnaga
+# Kareem Aboualnaga (kknaga.com)
 
-> kknaga.com is the personal portfolio and CV page of Kareem Aboualnaga, a technical lead based in London, UK. He leads the global search frontend at HubSpot. Before that he worked at AWS in Amsterdam and London, eBay, ABN AMRO Bank, SendCloud and Qurba, and started out as a freelancer on Upwork in 2017.
+> Personal website and career timeline of Kareem Aboualnaga, a Frontend Tech Lead based in London, UK, and independent builder of self-hosted web tools serving hundreds of thousands of users since 2017.
 
-The site is a single page covering his career history from 2017 to the present, plus personal projects. Since 2017 he has built and run personal websites that serve hundreds of thousands of users, self-hosted on a server at home. He speaks Arabic and English, and a little Dutch.
+Canonical URL: https://kknaga.com/ (single-page personal site in English). Career overview: Frontend Tech Lead at HubSpot in London (January 2026–present, leading global search frontend and content discovery/navigation); previously Frontend Engineer at Amazon Web Services (AWS) in London and Amsterdam (September 2022–January 2026, Resource Explorer search and Service Quotas); founding member of Ads New Ventures at eBay in Amsterdam (July 2021–September 2022); frontend engineer at ABN AMRO Bank (2020–2021), SendCloud (2019–2020), and Qurba (2018–2019); top-rated freelance developer on Upwork (2017–2018). Speaks Arabic, English, and basic Dutch. Contact: kareemaboualnaga@gmail.com.
 
 ## Main pages
 
-- [Homepage](https://kknaga.com/): Career history, background and personal projects.
-- [LinkedIn](https://www.linkedin.com/in/kkmet/): LinkedIn profile.
+- [Homepage & career timeline](https://kknaga.com/): Engineering philosophy, career history, personal projects, hobbies, and contact details.
 
 ## Personal projects
 
-- [lolskin.info](https://lolskin.info): League of Legends skins database.
-- [hexfuser.com](https://hexfuser.com): League of Legends build randomizer.
-- [kkmet.com](https://kkmet.com): Personal project site.
-- [thecarpicker.com](https://thecarpicker.com): Random car picker.
+- [lolskin.info](https://lolskin.info/): Free League of Legends skin database and interactive 3D skin viewer.
+- [hexfuser.com](https://hexfuser.com/): Free League of Legends random build generator.
+- [kkmet.com](https://kkmet.com/): Free League of Legends tools and randomizers running since 2017.
+- [thecarpicker.com](https://thecarpicker.com/): Free car discovery, comparison, and random car picker.
+
+## Optional
+
+- [LinkedIn](https://www.linkedin.com/in/kkmet/): Professional profile for Kareem Aboualnaga.
+- [deviantART](https://www.deviantart.com/specialflavour): Archive of earlier realistic pencil drawings.
+- [XML Sitemap](https://kknaga.com/sitemap.xml): Sitemap for kknaga.com.
